@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11 11:00 UTC (EOD/T+1)",
+  "lastUpdated": "2026-12-12 11:19 UTC (EOD/T+1)",
   "stocks": [
     {
       "ticker": "NASDAQ:CTSH",
@@ -15,14 +15,14 @@
         "horizon": "≥1–3 months to TP1 (trigger: Q2 earnings 29 Jul) · 6–12 months to TP2"
       },
       "crash": {
-        "currentPrice": 62.67,
+        "currentPrice": 61.42,
         "high52w": 87.03,
         "low52w": 37.08,
-        "dropPct": -28.0,
+        "dropPct": -29.4,
         "reason": "'SaaSpocalypse' AI-deflation panic hit IT services hardest; Berenberg downgrade framed Cognizant as lacking a differentiated mix vs. Accenture. Market pricing structural decline not visible in reported numbers."
       },
       "fundamentals": {
-        "pb": 1.91,
+        "pb": 1.87,
         "pbAvg5y": 3.3,
         "currentRatio": 2.22,
         "debtEquity": 0.14,
@@ -56,14 +56,14 @@
         "horizon": "≥3–6 months to TP1 · 9–15 months to TP2"
       },
       "crash": {
-        "currentPrice": 169.42,
+        "currentPrice": 164.55,
         "high52w": 269.11,
         "low52w": 146.32,
-        "dropPct": -37.0,
+        "dropPct": -38.9,
         "reason": "'SaaSpocalypse' fear that AI agents obsolete SaaS — despite Agentforce ARR of $1.2B growing +205% YoY. Record 13-day losing streak = capitulation; price has since based +13% off the low on volume."
       },
       "fundamentals": {
-        "pb": 3.63,
+        "pb": 3.53,
         "pbAvg5y": 4.8,
         "currentRatio": 0.73,
         "debtEquity": 1.03,
